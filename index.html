@@ -185,3 +185,159 @@
             <form id="registerForm" class="auth-form hidden">
                 <div class="form-group">
                     <label for="registerName">Full Name</label>
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerEmail">Email Address</label>
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPhone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="registerPhone"
+                        placeholder="Enter your phone number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerPassword">Password (min 6 characters)</label>
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Create a password"
+                        minlength="6"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerConfirmPassword">Confirm Password</label>
+                    <input
+                        type="password"
+                        id="registerConfirmPassword"
+                        placeholder="Confirm your password"
+                        required>
+                </div>
+
+                <button type="submit" class="main-button submit-button">
+                    Create Account
+                </button>
+            </form>
+
+            <!-- Logged In Member Info -->
+            <div id="loggedInPanel" class="logged-in-panel hidden">
+                <h3>Welcome back, <span id="memberName"></span>!</h3>
+                <p><strong>Email:</strong> <span id="memberEmail"></span></p>
+                <p><strong>Phone:</strong> <span id="memberPhone"></span></p>
+                <p class="member-note">Your name and email are automatically filled in the booking form below.</p>
+                <div class="member-actions">
+                    <a href="#booking" class="main-button">Go to Booking</a>
+                    <button type="button" id="panelLogoutBtn" class="logout-button large">Logout</button>
+                </div>
+            </div>
+
+            <p id="authMessage" class="auth-message"></p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section" id="booking">
+        <div class="section-heading">
+            <p class="small-title">RESERVE YOUR CAR</p>
+            <h2>Book Your <span>Car</span></h2>
+            <p>Fill in the form below to reserve your vehicle.</p>
+        </div>
+
+        <form id="bookingForm" class="booking-form">
+
+            <div class="form-group">
+                <label for="customerName">Full Name</label>
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your full name"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="customerEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="customerEmail"
+                    placeholder="Enter your email"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="selectedCar">Select Car</label>
+                <select id="selectedCar" required>
+                    <option value="">Choose a car</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="pickupDate">Pickup Date</label>
+                <input
+                    type="date"
+                    id="pickupDate"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="returnDate">Return Date</label>
+                <input
+                    type="date"
+                    id="returnDate"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="totalPrice">Total Price</label>
+                <input
+                    type="text"
+                    id="totalPrice"
+                    placeholder="Calculated automatically"
+                    readonly>
+            </div>
+
+            <div class="booking-summary" id="bookingSummary">
+                Select a car and dates to calculate the price.
+            </div>
+
+            <button type="submit" class="main-button submit-button">
+                Confirm Booking
+            </button>
+
+            <p id="bookingMessage" class="booking-message"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <a href="#" class="logo">
+                <span>CAR</span> RENTAL
+            </a>
+
+            <p>Your journey starts with the right car.</p>
+
+            <p class="copyright">
+                &copy; 2026 Car Rental System. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
